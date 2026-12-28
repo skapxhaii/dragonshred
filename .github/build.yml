@@ -5,6 +5,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Unzip the mod
+        run: unzip -o dragonshred.zip
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
